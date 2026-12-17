@@ -1,1 +1,0 @@
-import{Sr as e,hr as t}from"./index-BDxKW4dN.js";import{Calendar as n}from"./Marketing-B-lygVmB.js";var r=t();function i(){let t=e();return(0,r.jsx)(`div`,{className:`pt-4`,children:(0,r.jsx)(n,{onOpen:e=>t(`/review/job/${e}`)})})}export{i as default};
