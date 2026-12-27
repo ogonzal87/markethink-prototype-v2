@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560"><rect width="560" height="560" rx="120" fill="#0F1213"/><g fill="#D6FD3A" transform="translate(56 56) scale(.8)"><path d="M198 102 16 418h82l99-167 74 128 44-73z"/><path d="m363 103-43 73 48 86-89 157 84 2 48-82 50 82 83-1z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>MarkeThink</title>
+  <rect width="64" height="64" rx="14" fill="#fbf7f1"/>
+  <path fill="#201c19" transform="translate(4 18) scale(1.12 1.13) translate(-10.93 -35.25)" d="M10.93 60V35.8h5.87l.46 3.42c1.62-2.44 4.26-3.97 7.4-3.97 3.63 0 6.21 1.49 7.74 4.39 1.78-2.76 4.91-4.39 8.33-4.39 6.11 0 9.44 3.9 9.44 10.98V60h-6.63V46.85c0-3.92-1.48-5.95-4.54-5.95-3.18 0-5.11 2.48-5.11 6.49V60h-6.65V46.85c0-3.92-1.49-5.95-4.55-5.95-3.17 0-5.09 2.48-5.09 6.49V60Z"/>
+  <circle cx="55.5" cy="41.5" r="4.75" fill="#f96f2d"/>
+</svg>
