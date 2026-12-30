@@ -1,1 +1,0 @@
-import{Ji as e,wi as t}from"./index-DIbD_wdG.js";import{Calendar as n}from"./Marketing-CMQPkOVj.js";var r=t();function i(){let t=e();return(0,r.jsx)(`div`,{className:`pt-4`,children:(0,r.jsx)(n,{onOpen:e=>t(`/review/job/${e}`)})})}export{i as default};
