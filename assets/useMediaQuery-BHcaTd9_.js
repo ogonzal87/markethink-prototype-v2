@@ -1,1 +1,0 @@
-import{Li as e,Ri as t}from"./index-U5sNIMEh.js";var n=t(e(),1);function r(e){let[t,r]=n.useState(()=>typeof window<`u`&&window.matchMedia(e).matches);return n.useEffect(()=>{let t=window.matchMedia(e),n=()=>r(t.matches);return n(),t.addEventListener(`change`,n),()=>t.removeEventListener(`change`,n)},[e]),t}export{r as t};
